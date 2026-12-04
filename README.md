@@ -2,13 +2,15 @@
 
 **Tek dosyalık, sunucusuz, 3D dünya küresi tabanlı canlı veri ve araç paneli.**
 
-KRONOS // ULTRA, tek bir `kronos-ultra.html` dosyasından oluşan; Three.js ile çizilen etkileşimli bir dünya küresi (ve 2D harita modu) üzerinde konum, hava durumu, uydular, depremler, ağ araçları, döviz, güvenlik araçları ve daha fazlasını bir araya getiren siberpunk temalı bir kontrol merkezidir. Derleme, kurulum veya backend gerekmez: dosyayı tarayıcıda açmanız yeterlidir.
+KRONOS // ULTRA, tek bir `index.html` dosyasından oluşan; Three.js ile çizilen etkileşimli bir dünya küresi (ve 2D harita modu) üzerinde konum, hava durumu, uydular, depremler, ağ araçları, döviz, güvenlik araçları ve daha fazlasını bir araya getiren siberpunk temalı bir kontrol merkezidir. Derleme, kurulum veya backend gerekmez: dosyayı tarayıcıda açmanız yeterlidir.
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![Single File](https://img.shields.io/badge/Single-HTML%20file-00e5ff)
 ![No Backend](https://img.shields.io/badge/Backend-none-76ff03)
 
 > 🌐 Türkçe ve İngilizce arayüz desteği (TR / EN)
+
+🔗 **Canlı demo:** https://ilkeryegit7-dot.github.io/kronos-ultra/
 
 ---
 
@@ -78,18 +80,18 @@ KRONOS // ULTRA, tek bir `kronos-ultra.html` dosyasından oluşan; Three.js ile 
 git clone https://github.com/ilkeryegit7-dot/kronos-ultra.git
 cd kronos-ultra
 ```
-`kronos-ultra.html` dosyasını tarayıcıda açın. Başka hiçbir şey gerekmez.
+`index.html` dosyasını tarayıcıda açın. Başka hiçbir şey gerekmez.
 
 > 💡 Konum, pil ve benzeri tarayıcı API'leri için bazı tarayıcılar sayfanın `https://` veya `localhost` üzerinden açılmasını ister. Gerekirse basit bir yerel sunucu kullanın:
 > ```bash
 > python -m http.server 8000
 > ```
-> ardından `http://localhost:8000/kronos-ultra.html` adresine gidin.
+> ardından `http://localhost:8000/index.html` adresine gidin.
 
 ### GitHub Pages ile yayınlama
 1. Repo → **Settings → Pages**
 2. **Source:** `Deploy from a branch` → `main` / `(root)`
-3. İsterseniz dosyayı `index.html` olarak yeniden adlandırın; adres `https://ilkeryegit7-dot.github.io/kronos-ultra/` olur.
+3. Dosya `index.html` adıyla kök dizinde durduğu için site doğrudan şu adreste açılır: https://ilkeryegit7-dot.github.io/kronos-ultra/
 
 ### İlk açılış
 İlk girişte bir kullanıcı adı ve en az 8 karakterli bir şifre oluşturursunuz. Sonraki açılışlarda aynı bilgilerle giriş yaparsınız. Bu bilgiler yalnızca sizin tarayıcınızda şifreli saklanır. Ayarlar sekmesinden değiştirilebilir.
@@ -143,15 +145,16 @@ Deprem, afet, hava durumu, namaz vakti ve acil durum bilgileri üçüncü taraf 
 
 ```
 .
-├── kronos-ultra.html   # Uygulamanın tamamı (HTML + CSS + JS)
-└── README.md
+├── index.html   # Uygulamanın tamamı (HTML + CSS + JS)
+├── README.md
+└── LICENSE
 ```
 
 ---
 
 ## 🇬🇧 English Summary
 
-**KRONOS // ULTRA** is a single-file, serverless, cyberpunk-style dashboard built around an interactive 3D Earth (Three.js) with a 2D map mode. It combines location tools (GPS/IP, nearby places, prayer times & qibla, trip log, SOS share), weather & air quality, ISS and satellite tracking, live earthquakes and fault lines, network tools (speed test, packet analysis, DoH DNS benchmark, IP info), currency & crypto, security utilities (hash lab, password strength, Pwned Passwords check), world clock, unit converter and more. Open `kronos-ultra.html` in a browser, or host it on GitHub Pages. UI languages: Turkish and English. Login credentials are encrypted with AES-256-GCM + PBKDF2 and stored locally only.
+**KRONOS // ULTRA** is a single-file, serverless, cyberpunk-style dashboard built around an interactive 3D Earth (Three.js) with a 2D map mode. It combines location tools (GPS/IP, nearby places, prayer times & qibla, trip log, SOS share), weather & air quality, ISS and satellite tracking, live earthquakes and fault lines, network tools (speed test, packet analysis, DoH DNS benchmark, IP info), currency & crypto, security utilities (hash lab, password strength, Pwned Passwords check), world clock, unit converter and more. Open `index.html` in a browser, or host it on GitHub Pages. UI languages: Turkish and English. Login credentials are encrypted with AES-256-GCM + PBKDF2 and stored locally only.
 
 ---
 
